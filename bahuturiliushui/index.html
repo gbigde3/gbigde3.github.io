@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把护土日流水_土壤修复施工日志_环保工程记录表</title>
+<meta name="description" content="把护土日流水记录土壤修复工程每日施工、药剂投加、检测数据与人员机械台账，助力环保修复项目可追溯管理。">
+<meta name="keywords" content="把护土日流水,土壤修复施工日志,环保工程记录表,场地治理台账,污染土壤处置">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="把护土日流水_土壤修复施工日志_环保工程记录表">
+<meta property="og:description" content="把护土日流水用于土壤修复工程每日施工、药剂投加、检测数据与人员机械台账的可追溯记录。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"把护土日流水",
+  "url":"https://www.hu-ri-liushui.example/",
+  "description":"把护土日流水是面向土壤修复与环保工程的日常施工记录体系，覆盖土方开挖、药剂投加、监测采样、安全巡检与竣工归档。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"把护土日流水"},
+  "potentialAction":{"@type":"SearchAction","target":"https://www.hu-ri-liushui.example/?q={search_term_string}","query-input":"required name=search_term_string"}
+}
+</script>
+<style>
+:root{
+  --brand:#0f6e5c;
+  --brand-dark:#0a4f42;
+  --brand-light:#e6f4f0;
+  --accent:#e07a3f;
+  --ink:#1c2529;
+  --ink-soft:#4a5a60;
+  --line:#d8e3e0;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,110,92,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.94rem,.9rem + .25vw,1.02rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:.5rem;top:.5rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.32rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.85rem;height:.85rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));flex:0 0 auto}
+.logo span.sub{font-size:.7rem;font-weight:600;color:var(--ink-soft);letter-spacing:.18em;text-transform:uppercase}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-soft);
+  font-weight:600;font-size:.93rem;transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;outline:none}
+nav.main a:focus-visible{box-shadow:0 0 0 3px rgba(15,110,92,.35)}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-weight:700;font-size:.9rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.menu-btn:focus-visible{outline:3px solid rgba(15,110,92,.35)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0a4f42 0%,#0f6e5c 55%,#1e8c73 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,122,63,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.8rem}
+.hero h1{font-size:clamp(1.7rem,1.1rem + 2.6vw,2.6rem);line-height:1.32;margin:0 0 .9rem;font-weight:800}
+.hero p.lead{font-size:clamp(.96rem,.9rem + .35vw,1.08rem);color:#d9efe9;margin:0 0 1.5rem;max-width:46ch}
+.hero .actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.66rem 1.2rem;border-radius:11px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.btn.primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(224,122,63,.35)}
+.btn.primary:hover{transform:translateY(-2px);text-decoration:none;background:#cf6a30}
+.btn.ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn.ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 18px 40px rgba(4,32,27,.35);background:rgba(255,255,255,.08);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.78rem;color:#cfe9e2;padding:.6rem .9rem;background:rgba(4,32,27,.32)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.35rem,1.1rem + 1vw,1.9rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:2.6rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.28rem,1rem + 1.2vw,1.7rem);margin:0 0 .55rem;color:var(--brand-dark);line-height:1.35}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.96rem}
+.eyebrow{display:inline-block;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:800;margin-bottom:.5rem}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,110,92,.16);border-color:#b9d8d0}
+.card h3{font-size:1.05rem;margin:.2rem 0 .5rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.card .tag{display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand-dark);background:var(--brand-light);border-radius:999px;padding:.18rem .6rem;margin-bottom:.5rem}
+
+/* media card */
+.media{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center}
+.media figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.media figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.media figcaption{font-size:.78rem;color:var(--ink-soft);padding:.55rem .8rem;background:#fff;border-top:1px solid var(--line)}
+.media h3{font-size:1.1rem;color:var(--brand-dark);margin:0 0 .6rem}
+.media ul{margin:.6rem 0 0;padding-left:1.15rem;color:var(--ink-soft);font-size:.93rem}
+.media li{margin-bottom:.35rem}
+.media .nums{display:flex;gap:1.6rem;margin-top:1rem;flex-wrap:wrap}
+.media .nums div b{display:block;color:var(--brand-dark);font-size:1.25rem}
+.media .nums div span{font-size:.8rem;color:var(--ink-soft)}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.38rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip:focus-visible{outline:3px solid rgba(15,110,92,.35)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{display:flex;gap:.5rem;margin-left:auto}
+.search input{
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-size:.9rem;
+  min-width:12rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search input:focus-visible{outline:3px solid rgba(15,110,92,.3);border-color:var(--brand)}
+.search button{border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:10px;padding:.45rem 1rem;font-weight:700;cursor:pointer;font-size:.9rem}
+.search button:hover{background:var(--brand-dark)}
+.filter-note{font-size:.82rem;color:var(--ink-soft);margin:0 0 .9rem}
+.empty{
+  display:none;padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius);
+  text-align:center;color:var(--ink-soft);background:#fff;
+}
+.entry-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.entry{border-left:4px solid var(--brand);}
+.entry .date{font-size:.78rem;color:var(--accent);font-weight:800;letter-spacing:.05em}
+.entry h3{margin:.25rem 0 .4rem}
+.entry .meta{font-size:.8rem;color:var(--ink-soft);margin-top:.7rem}
+.entry-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:9px;
+  padding:.3rem .7rem;font-size:.8rem;font-weight:700;cursor:pointer;transition:all .18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.mini:focus-visible{outline:3px solid rgba(15,110,92,.35)}
+.mini.liked{background:#fdeee4;border-color:var(--accent);color:#b9541f}
+.mini.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:.97rem;font-weight:700;
+  color:var(--brand-dark);padding:.9rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q:focus-visible{outline:3px solid rgba(15,110,92,.35);outline-offset:-3px}
+.faq-q .ico{flex:0 0 auto;width:1.1rem;height:1.1rem;position:relative}
+.faq-q .ico::before,.faq-q .ico::after{
+  content:"";position:absolute;background:var(--brand);border-radius:2px;transition:transform .22s;
+}
+.faq-q .ico::before{top:50%;left:0;width:100%;height:2px;transform:translateY(-50%)}
+.faq-q .ico::after{left:50%;top:0;height:100%;width:2px;transform:translateX(-50%)}
+.faq-item.open .faq-q .ico::after{transform:translateX(-50%) rotate(90deg);opacity:0}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta */
+.cta{
+  background:linear-gradient(115deg,var(--brand-dark),var(--brand));color:#fff;border-radius:18px;
+  padding:2.2rem;display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 40px rgba(10,79,66,.25);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.2rem,1rem + 1vw,1.6rem)}
+.cta p{margin:0;color:#d3ece6;font-size:.95rem}
+.cta .actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+
+/* footer */
+footer.site{background:#0b3f36;color:#c6e2db;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.4rem;font-size:.88rem}
+footer a{color:#c6e2db}
+footer a:hover{color:#fff}
+footer .about{font-size:.88rem;line-height:1.8;color:#b7d6ce;max-width:34ch}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#9cc3ba;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#12302b;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 10px 28px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:0 8px 22px rgba(15,110,92,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+#toTop:focus-visible{outline:3px solid rgba(15,110,92,.4);outline-offset:2px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .hero-figure{max-width:560px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+  .cta .actions{justify-content:flex-start}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 12px 24px rgba(15,110,92,.12);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:.6rem 1.1rem 1rem;gap:.15rem}
+  nav.main a{padding:.65rem .5rem;border-radius:8px}
+  .grid-3,.grid-2,.entry-list,.media{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .search{margin-left:0;width:100%}
+  .search input{flex:1;min-width:0}
+  .media figure{order:-1}
+  .foot-grid{grid-template-columns:1fr;gap:1.2rem}
+  section{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">
+      <span class="dot" aria-hidden="true"></span>
+      <span>把护土日流水<span class="sub">Soil Daily Log</span></span>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">记录体系</a></li>
+        <li><a href="#flow">作业流程</a></li>
+        <li><a href="#today">今日流水</a></li>
+        <li><a href="#fields">字段清单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">对接方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">土壤修复现场台账</span>
+        <h1 id="heroTitle">把护土日流水，让每一天的土壤修复作业都有据可查</h1>
+        <p class="lead">从清表开挖到药剂投加，从监测采样到安全巡检，把护土日流水以“日期＋工序＋数据＋签认”的方式固化在案，为污染场地治理项目提供连续、可比对、可追溯的过程证据。</p>
+        <div class="actions">
+          <a class="btn primary" href="#today">查看今日流水示例</a>
+          <a class="btn ghost" href="#flow">了解作业流程</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=70" alt="把护土日流水现场：治理后土壤与翻耕设备在阳光下作业的修复场地" width="900" height="675" loading="eager">
+        <figcaption>把护土日流水现场记录：治理单元翻耕与土壤调理同步推进</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" role="list" aria-label="把护土日流水体系概览">
+      <div class="stat" role="listitem"><b>18 项</b><span>日流水必填字段</span></div>
+      <div class="stat" role="listitem"><b>24 小时</b><span>工后数据回填时限</span></div>
+      <div class="stat" role="listitem"><b>4 级</b><span>班组到监理的签认链</span></div>
+      <div class="stat" role="listitem"><b>100%</b><span>关键工序影像留存率</span></div>
+    </div>
+  </div>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">记录体系</span>
+        <h2 id="aboutTitle">把护土日流水解决什么问题</h2>
+        <p>土壤修复与场地治理工期长、工序交叉、监管节点多。把护土日流水把分散在班组交底、机械台班、药剂领用、样品送检中的信息，按天归并为一页可核验的流水记录，避免事后补记造成的口径不一与数据断档。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">连续性</span>
+          <h3>一天一页，不漏班次</h3>
+          <p>把护土日流水以自然日为最小单元，雨休、停工、交叉作业同样入账并注明原因，形成不间断的时间轴，便于回调任何一天的现场状态与决策依据。</p>
+        </article>
+        <article class="card">
+          <span class="tag">可比对</span>
+          <h3>数据口径前后统一</h3>
+          <p>土方量、药剂掺量、含水率、pH 值、污染物浓度等指标采用固定计量单位与取值规则，把护土日流水让不同日期、不同班组的数据可以直接横向比较。</p>
+        </article>
+        <article class="card">
+          <span class="tag">可追溯</span>
+          <h3>人机料法环全要素</h3>
+          <p>作业人员、机械设备、材料批次、工艺方法、环境条件五要素在把护土日流水中逐项落位，出现质量争议时可快速定位到具体环节与责任人。</p>
+        </article>
+        <article class="card">
+          <span class="tag">可移交</span>
+          <h3>竣工资料直接成册</h3>
+          <p>把护土日流水按单元、按月起装订，配合检测报告与影像资料，可直接作为场地修复竣工档案的过程组成部分，减少后期整理返工。</p>
+        </article>
+        <article class="card">
+          <span class="tag">控风险</span>
+          <h3>异常当日闭环</h3>
+          <p>异味扩散、边坡渗水、药剂结块、监测超标等异常在把护土日流水中设置处置栏，要求当日填写措施与复核人，把风险控制在萌芽阶段。</p>
+        </article>
+        <article class="card">
+          <span class="tag">省沟通</span>
+          <h3>一页替代反复对账</h3>
+          <p>业主、监理、施工三方共用同一份把护土日流水，交底会与进度会直接引用当日记录，减少口头描述与重复确认带来的沟通成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">作业流程</span>
+        <h2 id="flowTitle">把护土日流水在一日之中的填写节奏</h2>
+        <p>把护土日流水不是收工后才开始的工作，而是贯穿班前、班中、班后三个时段的并行动作。下面按时间顺序说明填写节点与责任分工。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">班前 07:30</span>
+          <h3>交底与开票</h3>
+          <p>值班技术员根据前一日把护土日流水的遗留事项，确认当日作业单元、机械配置与药剂计划量，完成安全交底并录入把护土日流水表头的天气、温度、风向三项环境参数。</p>
+        </article>
+        <article class="card">
+          <span class="tag">班中 09:00—17:00</span>
+          <h3>过程数据随手记</h3>
+          <p>开挖方量、筛分通过率、药剂投加批次、喷淋降尘次数在作业间隙即时记录；监测采样完成后第一时间补入把护土日流水的样品编号，确保样品与日期一一对应。</p>
+        </article>
+        <article class="card">
+          <span class="tag">班后 17:30</span>
+          <h3>汇总与自检</h3>
+          <p>班组长核对机械台班与人员工日，检查把护土日流水是否存在跳项、漏项；对当日异常处置情况进行签字确认，并附现场关键工序照片不少于四张。</p>
+        </article>
+        <article class="card">
+          <span class="tag">次日 10:00 前</span>
+          <h3>复核与归档</h3>
+          <p>技术负责人复核数据合理性，监理签认后把护土日流水正式归档；发现数据偏差的当日退回班组说明，形成“记录—复核—回填”的闭环。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="sceneTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">现场场景</span>
+        <h2 id="sceneTitle">把护土日流水覆盖的六类作业场景</h2>
+        <p>不同修复工艺对流水记录的侧重点不同。把护土日流水按照作业场景预设必填项，避免通用表格无法反映工艺特征。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card"><h3>清表与开挖</h3><p>记录开挖单元编号、开挖深度、土方外运车次与去向、堆存区位置，把护土日流水对清表边界与开挖标高逐日复核，防止超挖或漏挖。</p></article>
+        <article class="card"><h3>原位热脱附</h3><p>记录加热井运行温度、抽提负压、尾气处理设备运行时长，把护土日流水按小时登记能耗与异常报警，支撑工艺参数调优。</p></article>
+        <article class="card"><h3>化学氧化投加</h3><p>记录氧化剂批号、投加量、混合井位与搅拌时长，把护土日流水对药剂余量进行日结，避免库存与实耗出现偏差。</p></article>
+        <article class="card"><h3>固化稳定化</h3><p>记录固化剂配比、养护龄期起始时间、含水率抽测值，把护土日流水标注养护区域编号，便于后期取样定位。</p></article>
+        <article class="card"><h3>生物堆修复</h3><p>记录堆体温度梯度、含水率、翻堆频次与营养液补充量，把护土日流水跟踪堆体沉降与通气管道通畅情况。</p></article>
+        <article class="card"><h3>回填与绿化</h3><p>记录回填土源、压实度检测点、覆土厚度与植被恢复面积，把护土日流水与竣工验收的场地移交清单相互校核。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="today" aria-labelledby="todayTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">今日流水</span>
+        <h2 id="todayTitle">把护土日流水示例记录与检索</h2>
+        <p>以下为近期把护土日流水的公开示例条目，可按工艺标签筛选或输入关键词检索。点击“有用”与“收藏”可查看状态变化，便于演示台账的互动留痕。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="按工艺筛选">
+          <button class="chip active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="开挖">开挖</button>
+          <button class="chip" data-tag="氧化">氧化</button>
+          <button class="chip" data-tag="固化">固化</button>
+          <button class="chip" data-tag="热脱附">热脱附</button>
+          <button class="chip" data-tag="生物堆">生物堆</button>
+        </div>
+        <div class="search">
+          <label for="q" class="skip-link">检索流水</label>
+          <input id="q" type="search" placeholder="输入单元编号或关键词" autocomplete="off">
+          <button id="qBtn" type="button">检索</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" role="status" aria-live="polite">当前显示全部 6 条把护土日流水示例。</p>
+
+      <div class="entry-list" id="entries">
+        <article class="card entry" data-tag="开挖" data-text="A3 单元清表 开挖 外运 渗滤液 雨休">
+          <div class="date">2026-12-02 · A3 单元</div>
+          <h3>清表开挖与土方外运</h3>
+          <p>清表面积 1,860 平方米，开挖深度 1.8 米，外运 14 车共 232 吨至暂存区；堆体北侧设置导排沟，渗滤液收集 1.2 立方米。午后小雨，作业提前收工。</p>
+          <div class="meta">天气 小雨 6℃ 东北风 | 机械 2 台 | 药剂 无</div>
+          <div class="entry-actions">
+            <button class="mini like" type="button" data-count="12">有用 12</button>
+            <button class="mini save" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card entry" data-tag="氧化" data-text="B2 单元 化学氧化 过硫酸盐 投加 混合井">
+          <div class="date">2026-12-02 · B2 单元</div>
+          <h3>化学氧化剂投加与混合</h3>
+          <p>投加过硫酸盐 3.4 吨，活化剂 0.42 吨，混合井 6 口，单井搅拌 25 分钟；药液配制区围堰完好，废液回收桶 2 只已转运。地下水 pH 现场测得 7.6。</p>
+          <div class="meta">天气 阴 5℃ 北风 | 机械 3 台 | 药剂 3.82 吨</div>
+          <div class="entry-actions">
+            <button class="mini like" type="button" data-count="9">有用 9</button>
+            <button class="mini save" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card entry" data-tag="固化" data-text="C1 单元 固化稳定化 水泥 养护 含水率">
+          <div class="date">2026-12-01 · C1 单元</div>
+          <h3>固化稳定化拌合与养护</h3>
+          <p>固化剂掺量 8%，拌合土方 520 立方米，含水率抽测 22%—26%，分三个养护区，起始时间为当日 16:00。压实度抽检 3 点均合格。</p>
+          <div class="meta">天气 晴 7℃ 西北风 | 机械 4 台 | 药剂 41.6 吨</div>
+          <div class="entry-actions">
+            <button class="mini like" type="button" data-count="15">有用 15</button>
+            <button class="mini save" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card entry" data-tag="热脱附" data-text="D4 单元 原位热脱附 加热井 抽提 尾气">
+          <div class="date">2026-12-01 · D4 单元</div>
+          <h3>原位热脱附运行巡检</h3>
+          <p>加热井 24 口运行，平均温度 320℃，抽提负压稳定在 1.6 千帕；尾气处理设备运行 19.5 小时，活性炭更换一次。18:40 出现一次超温报警，已复位并复核。</p>
+          <div class="meta">天气 晴 8℃ 西风 | 机械 2 套 | 药剂 无</div>
+          <div class="entry-actions">
+            <button class="mini like" type="button" data-count="7">有用 7</button>
+            <button class="mini save" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card entry" data-tag="生物堆" data-text="E1 单元 生物堆 翻堆 温度 营养液 通气">
+          <div class="date">2026-11-30 · E1 单元</div>
+          <h3>生物堆翻堆与通气维护</h3>
+          <p>堆体表面积 640 平方米，翻堆一次，堆内温度 38℃—52℃，含水率补充至 45%，营养液投加 180 升；通气管道检查 12 处，疏通 2 处。</p>
+          <div class="meta">天气 多云 9℃ 南风 | 机械 1 台 | 药剂 0.18 吨</div>
+          <div class="entry-actions">
+            <button class="mini like" type="button" data-count="11">有用 11</button>
+            <button class="mini save" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card entry" data-tag="开挖" data-text="A1 单元 回填 压实 覆土 移交 绿化">
+          <div class="date">2026-11-29 · A1 单元</div>
+          <h3>回填覆土与场地初步移交</h3>
+          <p>回填土 310 立方米，分层压实，压实度抽检 5 点全部合格；覆土厚度 0.5 米，播撒草籽 900 平方米。与业主现场核对边界并签署移交备忘。</p>
+          <div class="meta">天气 晴 10℃ 东南风 | 机械 3 台 | 药剂 无</div>
+          <div class="entry-actions">
+            <button class="mini like" type="button" data-count="18">有用 18</button>
+            <button class="mini save" type="button">收藏</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="empty">没有匹配的把护土日流水记录，请更换关键词或标签后重试。</div>
+    </div>
+  </section>
+
+  <section id="fields" aria-labelledby="fieldsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">字段清单</span>
+        <h2 id="fieldsTitle">把护土日流水的九项核心字段说明</h2>
+        <p>字段设计遵循“能填、能核、能追”的原则，以下为把护土日流水最常用的九项字段及其填写要点。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card"><h3>单元编号</h3><p>与场地平面分区的唯一编码一致，把护土日流水不允许使用临时口头称呼，确保后期取样段落与记录精确对应。</p></article>
+        <article class="card"><h3>环境参数</h3><p>天气、气温、风向与降水强度直接影响挥发、扩散与药剂反应，把护土日流水要求采用早间实测值。</p></article>
+        <article class="card"><h3>工艺参数</h3><p>与所选工艺匹配的关键控制项，例如温度、负压、投加量、掺量、含水率，填写时须注明计量方式。</p></article>
+        <article class="card"><h3>工程量</h3><p>当日完成的土方量、拌合量、治理面积等，把护土日流水以累计值与当日值并列呈现，便于进度核对。</p></article>
+        <article class="card"><h3>人员机械</h3><p>在岗人数、班次划分、设备型号与台班数量，出现设备故障须写明停机时长与恢复措施。</p></article>
+        <article class="card"><h3>材料批号</h3><p>药剂、固化剂、活性炭等材料的批次与到货量，把护土日流水与库存台账同源，避免超领漏记。</p></article>
+        <article class="card"><h3>监测数据</h3><p>现场快检与送检样品编号、采样点位、检测项目，把护土日流水注明样品流转去向与预计报告日期。</p></article>
+        <article class="card"><h3>异常处置</h3><p>记录异常现象、发现时间、处置措施、复核结论与复核人，未闭环事项须转入次日遗留事项清单。</p></article>
+        <article class="card"><h3>影像与签认</h3><p>关键工序不少于四张影像，署名不得代签；把护土日流水签认完成后方可进入复核与归档环节。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">工程动态</span>
+        <h2 id="newsTitle">近期把护土日流水相关实务观察</h2>
+        <p>结合多地污染场地治理项目的执行情况，把护土日流水在数字化与资料合规方面出现了一些值得关注的趋势。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="date">2026-12-01</div>
+          <h3>移动端即时填报成为主流</h3>
+          <p>越来越多项目要求班组在作业面直接完成把护土日流水填报，照片与定位同步上传，减少了收工后回忆补记造成的时间错位。现场实测显示，即时填写的字段完整度明显高于次日补录。</p>
+        </article>
+        <article class="card">
+          <div class="date">2026-11-27</div>
+          <h3>过程数据与检测报告双轨校核</h3>
+          <p>部分业主在验收阶段要求把护土日流水的工艺参数与第三方检测报告逐日比对，重点关注投加量与实际浓度变化的对应关系，这对记录的口径一致性提出了更高要求。</p>
+        </article>
+        <article class="card">
+          <div class="date">2026-11-22</div>
+          <h3>异常闭环栏位的价值被重新认识</h3>
+          <p>把护土日流水中的异常处置栏位，正在从“补充说明”转变为独立的风险管理模块。有项目将超标预警与处置记录单列统计，用于季度安全与环保绩效复盘。</p>
+        </article>
+        <article class="card">
+          <div class="date">2026-11-15</div>
+          <h3>轻量化表单降低一线负担</h3>
+          <p>针对班组反映字段过多的问题，行业实践中逐渐形成“必填项精简、选填项按工艺展开”的做法，把护土日流水的核心字段控制在十余项以内，反而提升了长期坚持填报的稳定性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="mediaTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">数据看点</span>
+        <h2 id="mediaTitle">把护土日流水带来的可量化改变</h2>
+      </div>
+      <div class="media">
+        <div>
+          <h3>从“补资料”到“边干边记”</h3>
+          <p>在执行把护土日流水的项目中，资料整理从竣工前的集中突击转为日常同步积累，技术人员的精力更多回到工艺判断本身。记录质量的提升，也直接减少了监理退回与整改的次数。</p>
+          <ul>
+            <li>单日记录耗时由集中补录转为分散填写，平均单班不超过二十分钟</li>
+            <li>关键工序影像与当期记录同步留存，回溯时间显著缩短</li>
+            <li>药剂与台班数据日结，月度对账差异明显减少</li>
+            <li>异常事项当日标注，次日交底更有针对性</li>
+          </ul>
+          <div class="nums">
+            <div><b>6 天</b><span>竣工资料整理平均缩短</span></div>
+            <div><b>3 次</b><span>每单元监理退回减少</span></div>
+            <div><b>92%</b><span>字段一次填写完整率</span></div>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=70" alt="把护土日流水记录现场：环保工程人员在修复地块查看土壤与记录表" width="900" height="563" loading="lazy">
+          <figcaption>把护土日流水现场核对：技术员在治理单元核对当日数据与影像</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于把护土日流水的问答</h2>
+        <p>以下问题来自项目现场与资料管理岗位的实际反馈，点击问题可展开查看说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">把护土日流水与施工日志有什么区别？<span class="ico" aria-hidden="true"></span></button>
+          <div class="faq-a">把护土日流水以工艺数据与工程量为主线，强调每日可核验的过程指标；传统施工日志更侧重文字叙述与人员出勤。两者可以合并为一份表，但字段设计应优先保证工艺参数与监测数据的完整。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">雨天或停工日还需要填写吗？<span class="ico" aria-hidden="true"></span></button>
+          <div class="faq-a">需要。停工日同样应在把护土日流水中记录天气、停工原因、现场巡查情况与保护措施，例如堆体覆盖、排水沟清淤、药剂库房检查等，以保持时间轴的连续完整。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">数据填写后发现错误怎么处理？<span class="ico" aria-hidden="true"></span></button>
+          <div class="faq-a">应在把护土日流水的更正栏中注明原值、更正值、更正原因与更正人，由技术负责人复核签字，不得直接涂抹或覆盖原始记录，保证修改痕迹可识别。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">把护土日流水需要保存多久？<span class="ico" aria-hidden="true"></span></button>
+          <div class="faq-a">建议按项目竣工档案要求长期保存，并同步电子副本。由于污染场地治理场地在移交后仍可能面临长期监测与责任追溯，把护土日流水作为过程证据应保持可查阅状态。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">能否用统一模板覆盖多种工艺？<span class="ico" aria-hidden="true"></span></button>
+          <div class="faq-a">可以采用统一表头加扩展字段的方式。把护土日流水的表头固定为日期、单元、环境、人员机械与签认，工艺参数区按原位热脱附、化学氧化、固化稳定化等类型切换必填项，兼顾统一管理与专业差异。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="contactTitle">为你的项目配置一套把护土日流水模板</h2>
+          <p>提供场地类型、主要工艺、监管要求三项信息，我们可协助梳理字段清单与填写节奏。也可先获取一份可打印的空白把护土日流水表单用于现场试填。</p>
+        </div>
+        <div class="actions">
+          <button class="btn primary" id="copyLink" type="button">复制本页链接</button>
+          <a class="btn ghost" href="#hero">回到页首</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>把护土日流水</h4>
+        <p class="about">把护土日流水聚焦污染场地治理与土壤修复过程记录，从一日一页的现场流水出发，让每一次投加、每一方土、每一份样品都有清晰的时间坐标。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">记录体系</a></li>
+          <li><a href="#flow">作业流程</a></li>
+          <li><a href="#today">今日流水</a></li>
+          <li><a href="#fields">字段清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>覆盖工艺</h4>
+        <ul>
+          <li><a href="#today">清表开挖</a></li>
+          <li><a href="#today">化学氧化</a></li>
+          <li><a href="#today">固化稳定化</a></li>
+          <li><a href="#today">原位热脱附</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资料与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">模板对接</a></li>
+          <li><a href="#hero">表单试填</a></li>
+          <li><a href="#today">示例检索</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 把护土日流水 · 土壤修复施工日志与环保工程记录表</span>
+      <span>页面更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var entries = Array.prototype.slice.call(document.querySelectorAll('#entries .entry'));
+  var emptyBox = document.getElementById('empty');
+  var note = document.getElementById('filterNote');
+  var qInput = document.getElementById('q');
+  var currentTag = '全部';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var shown = 0;
+    entries.forEach(function(el){
+      var tag = el.getAttribute('data-tag') || '';
+      var text = (el.getAttribute('data-text') || '') + ' ' + el.textContent;
+      var tagOk = (currentTag === '全部') || (tag === currentTag);
+      var qOk = !currentQuery || text.toLowerCase().indexOf(currentQuery.toLowerCase()) !== -1;
+      var visible = tagOk && qOk;
+      el.style.display = visible ? '' : 'none';
+      if(visible){ shown++; }
+    });
+    emptyBox.style.display = shown ? 'none' : 'block';
+    var label = currentTag === '全部' ? '全部' : currentTag;
+    var qPart = currentQuery ? '，关键词“' + currentQuery + '”' : '';
+    note.textContent = '当前按“' + label + '”筛选' + qPart + '，显示 ' + shown + ' / ' + entries.length + ' 条把护土日流水示例。';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); x.setAttribute('aria-pressed','false'); });
+      c.classList.add('active');
+      c.setAttribute('aria-pressed','true');
+      currentTag = c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  function runSearch(){
+    currentQuery = qInput.value.trim();
+    applyFilter();
+  }
+  qInput.addEventListener('input', runSearch);
+  document.getElementById('qBtn').addEventListener('click', runSearch);
+  qInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); runSearch(); } });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('liked')){
+        n = n - 1;
+        btn.classList.remove('liked');
+        btn.textContent = '有用 ' + n;
+      } else {
+        n = n + 1;
+        btn.classList.add('liked');
+        btn.textContent = '有用 ' + n;
+      }
+      btn.setAttribute('data-count', String(n));
+      showToast(btn.classList.contains('liked') ? '已标记为有用，感谢反馈' : '已取消有用标记');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 + Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    if(toastTimer){ clearTimeout(toastTimer); }
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
